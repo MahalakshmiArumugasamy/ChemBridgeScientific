@@ -276,7 +276,7 @@ p {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  background: var(--color-bg) url("../images/hero-background.png") right center/cover no-repeat;
+  background: var(--color-bg) url("images/hero-background.png") right center/cover no-repeat;
   min-height: 560px;
   display: flex;
   align-items: center;
