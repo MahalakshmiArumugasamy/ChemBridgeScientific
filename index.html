@@ -219,6 +219,11 @@
     links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false')}});
     document.querySelectorAll('[data-product]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('product').value=a.dataset.product}));
     document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById("enquiry-form").onsubmit = async (e) => {
+    e.preventDefault();
+    await fetch(e.target.action, { method: "POST", body: new FormData(e.target) });
+    window.location.href = "index.html"; 
+  };
   </script>
 </body>
 </html>
